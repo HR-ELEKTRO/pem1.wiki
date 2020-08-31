@@ -20,6 +20,12 @@ De presentatie die is gegeven bij de introductie van het project kun je hier vin
 
 - [Kick\_off\_EEP71\_2020-2021.pptx](Presentaties/Kick_off_EEP71_2020-2021.pptx)  
 
+## RDM informatie
+
+- Lokaal ID1.161 
+- voor de sleutel melden bij Krijn Hagen en/of Piet Brusse
+- Voor informatie mbt route [https://www.rdmrotterdam.nl/wp-content/uploads/2017/02/Routebeschrijving-RDM-Events.pdf](routebeschrijving)
+
 ## Assessment
 
 Uitleg over de procedure die gevolgd wordt bij het assessment en de rubric die gebruikt wordt bij de beoordeling kun je hier vinden:
