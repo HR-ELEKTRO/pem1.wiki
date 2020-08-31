@@ -24,7 +24,7 @@ De presentatie die is gegeven bij de introductie van het project kun je hier vin
 
 - Lokaal ID1.161 
 - voor de sleutel melden bij Krijn Hagen en/of Piet Brusse
-- Voor informatie mbt route [https://www.rdmrotterdam.nl/wp-content/uploads/2017/02/Routebeschrijving-RDM-Events.pdf](routebeschrijving)
+- Voor informatie mbt route [Routeberschrijving](https://www.rdmrotterdam.nl/wp-content/uploads/2017/02/Routebeschrijving-RDM-Events.pdf)
 
 ## Assessment
 
