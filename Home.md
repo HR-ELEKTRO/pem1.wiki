@@ -18,7 +18,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 De presentatie die is gegeven bij de introductie van het project kun je hier vinden:
 
-- [Kick\_off\_EEP71\_2020-2021.pptx](Presentaties/Kick_off_EEP71_2020-2021.pptx)  
+- volgt
 
 ## RDM informatie
 
