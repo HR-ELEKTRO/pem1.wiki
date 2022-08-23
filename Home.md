@@ -20,12 +20,7 @@ De presentatie die is gegeven bij de introductie van het project kun je hier vin
 
 - volgt
 
-## RDM informatie
 
-- Lokaal RD03.23
-- voor de sleutel melden bij Krijn Hagen en/of Piet Brusse
-- Op donderdagen is er een docent vanuit Elektrotechniek aanwezig
-- Voor informatie mbt route [Routebeschrijving](https://www.rdmrotterdam.nl/wp-content/uploads/2017/02/Routebeschrijving-RDM-Events.pdf)
 
 ## Assessment
 
