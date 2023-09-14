@@ -20,9 +20,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Presentatie
 
-De presentatie die is gegeven bij de introductie van het project kun je hier vinden:
-
-- volgt
+De presentatie die is gegeven bij de introductie van het project kun je vinden op Brightspace
 
 ## Beoordeling leerdoelen 1 t/m 3
 
