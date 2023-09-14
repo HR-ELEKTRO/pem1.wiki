@@ -35,8 +35,8 @@ Jullie dienen zelf te bewijzen dat de beoordeling correct is.
 Voeg verwijzingen toe naar bewijsstukken. 
 Zo’n bewijsstuk zou b.v. de presentatie of het plan van aanpak kunnen zijn, maar ook een mailwisseling of een link naar een online planningstool.
 
-- [Beoordelingsformulier EEP71 leerdoelen 1 t/m 3](Formulieren/Beoordelingsformulier_EEP71_leerdoelen_1_tm_3.xlsx).
-- [Beoordelingsmodel EEP71 leerdoelen 1 t/m 3](Formulieren/Beoordelingsmodel_EEP71_leerdoelen_1_tm_3.xlsx).
+- [Beoordelingsformulier EEP71 leerdoelen 1 t/m 3](Formulieren/Beoordelingsformulier_EEP71_leerdoelen_1_tm_3.docx).
+- [Beoordelingsmodel EEP71 leerdoelen 1 t/m 3](Formulieren/Beoordelingsmodel_EEP71_leerdoelen_1_tm_3.pdf).
 
 Het ingevulde beoordelingsformulier dient uiterlijk woensdag 20 september 23:59 ingeleverd te worden op Brightspace in de bijbehorende opdracht.
 
