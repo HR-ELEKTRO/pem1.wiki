@@ -16,7 +16,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Template projectdocumentatie
 
-- [Template Projectdocumentatie](Projecthandboek/Template_Projectdocument_28-01-2018.docx) 
+- [Template Projectdocumentatie](Projecthandboek/Template_Projectdocument_28-01-2018.docx).
 
 ## Presentatie
 
@@ -24,6 +24,21 @@ De presentatie die is gegeven bij de introductie van het project kun je hier vin
 
 - volgt
 
+## Beoordeling leerdoelen 1 t/m 3
+
+Hieronder vind je het beoordelingsformulier voor de eerste drie leerdoelen van EEP71 en het bijbehorende beoordelingsmodel. 
+De eerste drie leerdoelen worden per projectgroep (dus niet individueel) beoordeeld na de presentatie van week 4. 
+Als een student geen of onvoldoende heeft bijgedragen aan het groepsresultaat, dan kan dit met de begeleidend docent besproken worden. 
+Het is de bedoeling dat de projectgroep zelf het de eerste twee lege kolommen van het beoordelingsformulier invult. 
+Gebruik het beoordelingsmodel om elk leerdoel zelf te beoordelen met een Onvoldoende, Voldoende of Goed. 
+Jullie dienen zelf te bewijzen dat de beoordeling correct is. 
+Voeg verwijzingen toe naar bewijsstukken. 
+Zo’n bewijsstuk zou b.v. de presentatie of het plan van aanpak kunnen zijn, maar ook een mailwisseling of een link naar een online planningstool.
+
+- [Beoordelingsformulier EEP71 leerdoelen 1 t/m 3](Formulieren/Beoordelingsformulier_EEP71_leerdoelen_1_tm_3.xlsx).
+- [Beoordelingsmodel EEP71 leerdoelen 1 t/m 3](Formulieren/Beoordelingsmodel_EEP71_leerdoelen_1_tm_3.xlsx).
+
+Het ingevulde beoordelingsformulier dient uiterlijk woensdag 20 september 23:59 ingeleverd te worden op Brightspace in de bijbehorende opdracht.
 
 ## Extra informatie
 
