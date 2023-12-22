@@ -35,6 +35,7 @@ Zo’n bewijsstuk zou b.v. de presentatie of het plan van aanpak kunnen zijn, ma
 
 - [Beoordelingsformulier EEP71 leerdoelen 1 t/m 3](Formulieren/Beoordelingsformulier_EEP71_leerdoel_1_tm_3.docx).
 - [Beoordelingsmodel EEP71 leerdoelen 1 t/m 3](Formulieren/Beoordelingsmodel_EEP71_leerdoel_1_tm_3.pdf).
+- [Beoordelingsformulier EEP71 leerdoelen 4 t/m 11](Formulieren/Beoordelingsformulier_EEP71_leerdoel_4_tm_11.docx).
 - [Beoordelingsmodel EEP71 leerdoelen 4 t/m 11](Formulieren/beoordelingsmodel_EEP71_leerdoel_4_tm_11.pdf).
 
 Het ingevulde beoordelingsformulier en de bijbehorende bewijsstukken dienen uiterlijk woensdag 20 september 23:59 ingeleverd te worden op Brightspace in de bijbehorende opdracht.
