@@ -35,10 +35,20 @@ Zo’n bewijsstuk zou b.v. de presentatie of het plan van aanpak kunnen zijn, ma
 
 - [Beoordelingsformulier EEP71 leerdoelen 1 t/m 3](Formulieren/Beoordelingsformulier_EEP71_leerdoel_1_tm_3.docx).
 - [Beoordelingsmodel EEP71 leerdoelen 1 t/m 3](Formulieren/Beoordelingsmodel_EEP71_leerdoel_1_tm_3.pdf).
+
+Het ingevulde beoordelingsformulier en de bijbehorende bewijsstukken dienen ingeleverd te worden op Brightspace in de bijbehorende opdracht voor de daar genoemde deadline.
+Het is een groepsbeoordeling, dus slechts één lid van de groep hoeft het, namens de groep, in te leveren.
+
+## Beoordeling leerdoelen 4 t/m 11
+
+Hieronder vind je het beoordelingsformulier voor de laatste acht leerdoelen van EEP71 en het bijbehorende beoordelingsmodel.
+
 - [Beoordelingsformulier EEP71 leerdoelen 4 t/m 11](Formulieren/Beoordelingsformulier_EEP71_leerdoel_4_tm_11.docx).
 - [Beoordelingsmodel EEP71 leerdoelen 4 t/m 11](Formulieren/beoordelingsmodel_EEP71_leerdoel_4_tm_11.pdf).
 
 Het ingevulde beoordelingsformulier en de bijbehorende bewijsstukken dienen ingeleverd te worden op Brightspace in de bijbehorende opdracht voor de daar genoemde deadline.
+Het betreft (gedeeltelijk) een individuele beoordeling, dus elk groepslid dient een en ander zelf in te leveren.
+Voor leerdoel 4 en 5 worden jullie als groep beoordeeld, dus het is de bedoeling dat elk groepslid daar hetzelfde invult op het beoordelingsformulier en dezelfde bewijsstukken toevoegt.
 
 ## Extra informatie
 
