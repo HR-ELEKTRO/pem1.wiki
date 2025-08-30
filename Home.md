@@ -1,6 +1,6 @@
 # EEP71 - Electrical Engineering Project semester 7
 
-Dit repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om studiemateriaal voor de module "EEP71 - Electrical Engineering Project semester 7" te verspreiden.
+Dit repository is bedoeld voor studenten en docenten van de minoren Embedded Systems en Electrical Power Engineering van de Hogeschool Rotterdam en wordt gebruikt om studiemateriaal voor de module "EEP71 - Electrical Engineering Project semester 7" te verspreiden.
 
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/eep71/issues) aan.
 
@@ -48,7 +48,7 @@ Hieronder vind je het beoordelingsformulier voor de laatste acht leerdoelen van 
 
 Het ingevulde beoordelingsformulier en de bijbehorende bewijsstukken dienen ingeleverd te worden op Brightspace in de bijbehorende opdracht voor de daar genoemde deadline.
 Het betreft (gedeeltelijk) een individuele beoordeling, dus elk groepslid dient een en ander zelf in te leveren.
-Voor leerdoel 4 en 5 worden jullie als groep beoordeeld, dus het is de bedoeling dat elk groepslid daar hetzelfde invult op het beoordelingsformulier en dezelfde bewijsstukken toevoegt.
+Voor leerdoel 4 en 5 worden jullie als groep beoordeeld, dus het is de bedoeling dat elk groepslid daar hetzelfde invult op het beoordelingsformulier en dezelfde verwijzingen naar bewijsstukken benoemt.
 
 ## Extra informatie
 
