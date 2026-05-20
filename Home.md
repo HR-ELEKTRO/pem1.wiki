@@ -1,13 +1,13 @@
-# EEP71 - Electrical Engineering Project semester 7
+# PEM1 - Project Elektrotechniek Minor
 
-Dit repository is bedoeld voor studenten en docenten van de minoren Embedded Systems en Electrical Power Engineering van de Hogeschool Rotterdam en wordt gebruikt om studiemateriaal voor de module "EEP71 - Electrical Engineering Project semester 7" te verspreiden.
+Deze repository is bedoeld voor studenten en docenten van de minoren Embedded Systems en Electrical Power Engineering van de Hogeschool Rotterdam en wordt gebruikt om studiemateriaal voor de module "PEM1 - Project Elektrotechniek Minor" te verspreiden.
 
-De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/eep71/issues) aan.
+De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://github.com/HR-ELEKTRO/pem1/issues) aan.
 
 ## Cursushandleiding
 
-- [Cursushandleiding\_EEP71.pdf](Cursushandleiding/Cursushandleiding_EEP71.pdf) om dubbelzijdig af te drukken.
-- [Cursushandleiding\_EEP71\_ebook.pdf](Cursushandleiding/Cursushandleiding_EEP71_ebook.pdf) om online te bekijken.
+- [Cursushandleiding\_PEM1.pdf](Cursushandleiding/Cursushandleiding_PEM1.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding\_PEM1\_ebook.pdf](Cursushandleiding/Cursushandleiding_PEM1_ebook.pdf) om online te bekijken.
 
 ## Projecthandboek Elektrotechniek
 
@@ -24,7 +24,7 @@ De presentatie die is gegeven bij de introductie van het project kun je vinden o
 
 ## Beoordeling leerdoelen 1 t/m 3
 
-Hieronder vind je het beoordelingsformulier voor de eerste drie leerdoelen van EEP71 en het bijbehorende beoordelingsmodel. 
+Hieronder vind je het beoordelingsformulier voor de eerste drie leerdoelen van PEM1 en het bijbehorende beoordelingsmodel. 
 De eerste drie leerdoelen worden per projectgroep (dus niet individueel) beoordeeld na de presentatie van week 4. 
 Als een student geen of onvoldoende heeft bijgedragen aan het groepsresultaat, dan kan dit met de begeleidend docent besproken worden. 
 Het is de bedoeling dat de projectgroep zelf het de eerste twee lege kolommen van het beoordelingsformulier invult. 
@@ -33,18 +33,18 @@ Jullie dienen zelf te bewijzen dat de beoordeling correct is.
 Voeg verwijzingen toe naar bewijsstukken. 
 Zo’n bewijsstuk zou b.v. de presentatie of het plan van aanpak kunnen zijn, maar ook een mailwisseling of een link naar een online planningstool.
 
-- [Beoordelingsformulier EEP71 leerdoelen 1 t/m 3](Formulieren/Beoordelingsformulier_EEP71_leerdoel_1_tm_3.docx).
-- [Beoordelingsmodel EEP71 leerdoelen 1 t/m 3](Formulieren/Beoordelingsmodel_EEP71_leerdoel_1_tm_3.pdf).
+- [Beoordelingsformulier PEM1 leerdoelen 1 t/m 3](Formulieren/Beoordelingsformulier_PEM1_leerdoel_1_tm_3.docx).
+- [Beoordelingsmodel PEM1 leerdoelen 1 t/m 3](Formulieren/Beoordelingsmodel_PEM1_leerdoel_1_tm_3.pdf).
 
 Het ingevulde beoordelingsformulier en de bijbehorende bewijsstukken dienen ingeleverd te worden op Brightspace in de bijbehorende opdracht voor de daar genoemde deadline.
 Het is een groepsbeoordeling, dus slechts één lid van de groep hoeft het, namens de groep, in te leveren.
 
 ## Beoordeling leerdoelen 4 t/m 11
 
-Hieronder vind je het beoordelingsformulier voor de laatste acht leerdoelen van EEP71 en het bijbehorende beoordelingsmodel.
+Hieronder vind je het beoordelingsformulier voor de laatste acht leerdoelen van PEM1 en het bijbehorende beoordelingsmodel.
 
-- [Beoordelingsformulier EEP71 leerdoelen 4 t/m 11](Formulieren/Beoordelingsformulier_EEP71_leerdoel_4_tm_11.docx).
-- [Beoordelingsmodel EEP71 leerdoelen 4 t/m 11](Formulieren/beoordelingsmodel_EEP71_leerdoel_4_tm_11.pdf).
+- [Beoordelingsformulier PEM1 leerdoelen 4 t/m 11](Formulieren/Beoordelingsformulier_PEM1_leerdoel_4_tm_11.docx).
+- [Beoordelingsmodel PEM1 leerdoelen 4 t/m 11](Formulieren/beoordelingsmodel_PEM1_leerdoel_4_tm_11.pdf).
 
 Het ingevulde beoordelingsformulier en de bijbehorende bewijsstukken dienen ingeleverd te worden op Brightspace in de bijbehorende opdracht voor de daar genoemde deadline.
 Het betreft (gedeeltelijk) een individuele beoordeling, dus elk groepslid dient een en ander zelf in te leveren.
