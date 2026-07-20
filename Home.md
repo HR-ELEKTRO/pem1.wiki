@@ -6,8 +6,8 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 ## Cursushandleiding
 
-- [Cursushandleiding\_PEM1.pdf](Cursushandleiding/Cursushandleiding_PEM1.pdf) om dubbelzijdig af te drukken.
-- [Cursushandleiding\_PEM1\_ebook.pdf](Cursushandleiding/Cursushandleiding_PEM1_ebook.pdf) om online te bekijken.
+- [Cursushandleiding\_PEM10.pdf](Cursushandleiding/Cursushandleiding_PEM10.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding\_PEM10\_ebook.pdf](Cursushandleiding/Cursushandleiding_PEM10_ebook.pdf) om online te bekijken.
 
 ## Projecthandboek Elektrotechniek
 
