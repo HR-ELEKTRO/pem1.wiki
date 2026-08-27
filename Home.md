@@ -4,6 +4,10 @@ Deze repository is bedoeld voor studenten en docenten van de minoren Embedded Sy
 
 De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://github.com/HR-ELEKTRO/pem1/issues) aan.
 
+## Voor je begint: pas je browserinstellingen aan!
+
+In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van links naar specifieke locaties in andere pdf-bestanden. Om deze documenten te bekijken in de browser (in plaats van ze te downloaden) is het nodig om je browserinstellingen aan te passen, zie [https://hrelektrotechniek.bitbucket.io/pdf/](https://hrelektrotechniek.bitbucket.io/pdf/). **Doe dat nu meteen!**
+
 ## Cursushandleiding
 
 - [Cursushandleiding\_PEM10.pdf](Cursushandleiding/Cursushandleiding_PEM10.pdf) om dubbelzijdig af te drukken.
